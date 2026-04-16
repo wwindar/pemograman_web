@@ -1,0 +1,91 @@
+/* Pengaturan Dasar Body */
+body {
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Bagian Header */
+.main-header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.main-header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.main-header p {
+    color: #ecf0f1;
+    font-family: Tahoma, sans-serif;
+    font-size: 1.1em;
+}
+
+/* Kontainer Utama */
+.container {
+    width: 80%;
+    margin: 30px auto; /* Membuat konten rata tengah */
+    text-align: center;
+}
+
+/* Judul dan Garis Pemisah */
+.menu-section h2 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.separator {
+    width: 50%;
+    border: 1px solid #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Tabel Menu */
+.menu-table {
+    width: 100%;
+    border-collapse: collapse; /* Menghilangkan celah antar border */
+    background-color: white;
+}
+
+.menu-table th, .menu-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.menu-table th {
+    background-color: #3498db;
+    color: white;
+}
+
+.menu-table tr:nth-child(even) {
+    background-color: #f9f9f9; /* Baris belang-beling untuk estetika */
+}
+
+.text-left {
+    text-align: left;
+}
+
+/* Pengaturan Gambar dalam Tabel */
+.menu-table img {
+    width: 120px;
+    height: 80px;
+    border-radius: 4px; /* Sedikit lengkungan di pojok gambar */
+}
+
+/* Bagian Footer */
+.main-footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    font-size: 0.9em;
+}
+
+.main-footer p {
+    margin: 5px 0;
+}
